@@ -1,0 +1,9 @@
+﻿  Source.cpp
+D:\killMeDaddy2\killMeDaddy2\Console.h(36): warning C4091: 'static ': ignored on left of 'Console::COLOUR' when no variable is declared
+D:\killMeDaddy2\killMeDaddy2\Source.cpp(38,15): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  Generating code
+  1 of 52 functions ( 1.9%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  Zombie Island.vcxproj -> D:\c++\Zombie Island Coursework\Zombie Island\Release\Zombie Island.exe

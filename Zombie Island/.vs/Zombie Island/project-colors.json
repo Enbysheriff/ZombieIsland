@@ -1,0 +1,16 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "e48f1a30-fabc-4f2e-863c-a5dd6780d3ce": {
+      "ProjectGuid": "e48f1a30-fabc-4f2e-863c-a5dd6780d3ce",
+      "DisplayName": "Zombie Island",
+      "ColorIndex": 0
+    },
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "Miscellaneous Files",
+      "ColorIndex": -1
+    }
+  },
+  "NextColorIndex": 1
+}
